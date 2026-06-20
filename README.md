@@ -3,8 +3,11 @@ This project documents setting up an AI-assisted development environment as part
 
 # Tool Installed
 **Cursor IDE** - AI powered code editor (https://cursor.com/)
-**Claude Code** - Anthropic's AI coding assistant, added inside Cursor 
+
+**Claude Code** - Anthropic's AI coding assistant, added inside Cursor
+ 
 **Codex** - OpenAI's AI coding assistant, added inside Cursor 
+
 **Git & GitHub** - for version control and hosting this respository 
 
 #### Steps I Completed
