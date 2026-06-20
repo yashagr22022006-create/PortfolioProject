@@ -23,6 +23,9 @@ This project documents setting up an AI-assisted development environment as part
 **Claude gave incomplete instructions**- The instructions where provided assuming that my system had Git installed previously and this resulted in the occurance of errors in my command pallete (Git:Clone)
 *Solution - To be honest i got frustrated at first as i was not able to address the problem to claude. This was because i had less coding vocabulary (nearly nill) so i snapped a picture of the error and asked Claude about the problem*
 
+**Git wouldn’t let me commit until I set my user.name and user.emai**- After everything was done, I was not able to commit te entire project in Git 
+*Solution - Again it was Claude and the snap feature with saved me*
+
 [Claude and ChatGPT made things quite easy and it was a smooth sail]
 
 ## What i learned
